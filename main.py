@@ -1,4 +1,8 @@
-"""One line you say to your alarm clock when it rings."""
+"""One line you say to your alarm clock when it rings.
+
+Revised after a local run: past-self optimism beat the snooze drafts
+because it is shorter and recognize lands last.
+"""
 
 import os
 
